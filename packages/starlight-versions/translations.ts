@@ -30,4 +30,13 @@ export const Translations = {
     'starlightVersions.search.outdated.slug': 'Búsqueda limitada a la versión {{slug}}.',
     'starlightVersions.select.accessibleLabel': 'Seleccionar versión',
   },
+  tr: {
+    'starlightVersions.link.latest': 'Güncel belgeler için <a href={{link}}>en son sürüme</a> geçin.',
+    'starlightVersions.outdated.label': 'Bu içerik {{label}} içindir.',
+    'starlightVersions.outdated.slug': 'Bu içerik {{slug}} sürümü içindir.',
+    'starlightVersions.search.link.latest': 'Güncel sonuçlar için <a href={{link}}>en son sürüme</a> geçin.',
+    'starlightVersions.search.outdated.label': 'Arama {{label}} ile sınırlıdır.',
+    'starlightVersions.search.outdated.slug': 'Arama {{slug}} sürümü ile sınırlıdır.',
+    'starlightVersions.select.accessibleLabel': 'Sürüm seç',
+  },
 }
